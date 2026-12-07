@@ -21,3 +21,6 @@ next-env.d.ts
 .DS_Store
 *.log
 .vercel
+
+# local handoff note for coding agents
+HANDOFF.md
